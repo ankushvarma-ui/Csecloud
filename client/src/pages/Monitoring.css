@@ -1,0 +1,19 @@
+.monitor-refresh { display:flex; align-items:center; gap:8px; font-size:.78rem; color:var(--mist); }
+.refresh-dot { width:8px; height:8px; border-radius:50%; background:var(--teal); animation:pulse 2s infinite; flex-shrink:0; }
+.mb-20 { margin-bottom:20px; }
+.monitor-rings { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; }
+.ring-title { font-size:.8rem; color:var(--mist); font-weight:500; text-align:center; margin-bottom:8px; }
+.monitor-big { font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--text); margin:8px 0; }
+.monitor-big span { font-size:.85rem; color:var(--mist); font-weight:400; }
+.monitor-note { font-size:.74rem; color:var(--mist); margin-bottom:8px; }
+.card-heading { font-family:'Syne',sans-serif; font-size:.95rem; font-weight:700; margin-bottom:16px; }
+
+.alerts-list { display:flex; flex-direction:column; gap:10px; }
+.alert-item {
+  display:flex; align-items:flex-start; gap:12px;
+  background:var(--card); border:1px solid; border-radius:10px; padding:12px 14px;
+}
+.alert-icon  { font-size:1.1rem; flex-shrink:0; margin-top:1px; }
+.alert-title { font-size:.85rem; font-weight:600; margin-bottom:3px; }
+.alert-desc  { font-size:.76rem; color:var(--mist); }
+.alert-badge { margin-left:auto; font-size:.65rem; font-weight:700; padding:3px 8px; border-radius:100px; flex-shrink:0; letter-spacing:.08em; }

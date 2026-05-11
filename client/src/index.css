@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --bg:      #06080f;
+  --surface: #0c0f1e;
+  --panel:   #111527;
+  --card:    #161b2e;
+  --border:  rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.13);
+  --sky:     #4f8ef7;
+  --sky-dim: rgba(79,142,247,0.15);
+  --sky-glow:rgba(79,142,247,0.28);
+  --teal:    #0fd9b4;
+  --amber:   #f5a623;
+  --rose:    #f0506e;
+  --lilac:   #a78bfa;
+  --mist:    #6b7fa8;
+  --text:    #e8eeff;
+  --text-soft:rgba(232,238,255,0.65);
+  --sidebar-w: 240px;
+  --topbar-h:  60px;
+  --radius:    14px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+h1,h2,h3,h4,h5 { font-family: 'Syne', sans-serif; }
+
+button, input, select, textarea { font-family: 'DM Sans', sans-serif; }
+
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--sky); border-radius: 3px; }
+
+/* ── Animations ── */
+@keyframes fadeUp   { from { opacity:0; transform:translateY(20px) } to { opacity:1; transform:none } }
+@keyframes fadeIn   { from { opacity:0 } to { opacity:1 } }
+@keyframes gridDrift{ from { background-position:0 0 } to { background-position:0 60px } }
+@keyframes pulse    { 0%,100%{opacity:1} 50%{opacity:.4} }
+@keyframes toastIn  { from{opacity:0;transform:translateX(20px)} to{opacity:1;transform:none} }
+@keyframes spin     { to { transform:rotate(360deg) } }
+@keyframes barGrow  { from { transform:scaleY(0) } to { transform:scaleY(1) } }
+
+.fade-up  { animation: fadeUp  .5s both; }
+.fade-in  { animation: fadeIn  .35s both; }
+.fade-up-1{ animation: fadeUp  .5s .08s both; }
+.fade-up-2{ animation: fadeUp  .5s .16s both; }
+.fade-up-3{ animation: fadeUp  .5s .24s both; }
+
+/* ── Layout ── */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  margin-left: var(--sidebar-w);
+  margin-top: var(--topbar-h);
+  flex: 1;
+  min-height: calc(100vh - var(--topbar-h));
+  background: var(--bg);
+  padding: 28px;
+}
+
+/* ── Grid helpers ── */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.grid-auto{ display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:14px; }
+
+@media (max-width: 900px) {
+  .main-content { margin-left: 0; }
+  .grid-2,.grid-3,.grid-4 { grid-template-columns: 1fr; }
+}

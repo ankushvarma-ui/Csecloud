@@ -1,0 +1,4 @@
+.dep-quick-row { display:flex; gap:12px; align-items:flex-start; flex-wrap:wrap; }
+.dep-quick-row .field { min-width:160px; }
+.form-row-2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.card-heading { font-family:'Syne',sans-serif; font-size:.95rem; font-weight:700; margin-bottom:16px; }

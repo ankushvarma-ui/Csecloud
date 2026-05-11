@@ -1,0 +1,19 @@
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  background: var(--panel);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.75);
+  max-width: 320px;
+  animation: toastIn .3s both;
+}
+.toast-icon { font-size: 1.3rem; flex-shrink: 0; }
+.toast-title { font-size: .87rem; font-weight: 700; margin-bottom: 2px; color: var(--text); }
+.toast-msg   { font-size: .75rem; color: var(--mist); }

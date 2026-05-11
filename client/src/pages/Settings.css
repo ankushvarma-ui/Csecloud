@@ -1,0 +1,28 @@
+.card-heading { font-family:'Syne',sans-serif; font-size:.95rem; font-weight:700; margin-bottom:16px; }
+.settings-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
+
+.twofa-row { margin-bottom:16px; }
+.toggle-label { display:flex; align-items:center; gap:14px; cursor:pointer; }
+
+.toggle {
+  width:44px; height:24px; border-radius:12px; background:var(--border2);
+  position:relative; cursor:pointer; transition:background .2s; flex-shrink:0;
+}
+.toggle-on { background:var(--sky); }
+.toggle-thumb {
+  position:absolute; top:3px; left:3px; width:18px; height:18px;
+  border-radius:50%; background:#fff; transition:transform .2s;
+  box-shadow:0 1px 4px rgba(0,0,0,.3);
+}
+.toggle-on .toggle-thumb { transform:translateX(20px); }
+
+.notif-list { display:flex; flex-direction:column; gap:0; }
+.notif-item {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:14px 0; border-bottom:1px solid var(--border); gap:20px;
+}
+.notif-item:last-child { border-bottom:none; }
+.notif-title { font-size:.88rem; font-weight:500; color:var(--text); margin-bottom:3px; }
+.notif-desc  { font-size:.75rem; color:var(--mist); }
+
+@media(max-width:700px){ .settings-grid { grid-template-columns:1fr; } }
