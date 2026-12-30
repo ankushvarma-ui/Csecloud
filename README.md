@@ -13,7 +13,7 @@ csc-cloud/
 │
 ├── server/                   ← Express + MongoDB Backend
 │   ├── index.js              ← Entry point
-│   ├── .env                  ← Environment variables
+│   ├── .env.example                  ← Environment variables
 │   ├── models/
 │   │   ├── User.js
 │   │   ├── VM.js
@@ -37,7 +37,7 @@ csc-cloud/
 │
 └── client/                   ← React Frontend
     ├── public/index.html
-    ├── .env
+    ├── .env.example
     └── src/
         ├── index.js
         ├── App.jsx            ← Router + Layout
@@ -92,16 +92,16 @@ npm run install-all
 
 ### 2. Configure Environment
 
-**server/.env** (already created):
+**server/.env** (copy `server/.env.example` and set your own `JWT_SECRET`):
 ```
 PORT=5000
 MONGO_URI=mongodb://localhost:27017/csc-cloud
-JWT_SECRET=csc_cloud_super_secret_jwt_key_2026
+JWT_SECRET=replace-with-a-long-random-string
 JWT_EXPIRE=7d
 CLIENT_URL=http://localhost:3000
 ```
 
-**client/.env** (already created):
+**client/.env** (copy `client/.env.example`):
 ```
 REACT_APP_API_URL=http://localhost:5000/api
 ```
